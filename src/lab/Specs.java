@@ -16,6 +16,14 @@ package lab;
  */
 public class Specs {
 
+    /**
+     *  ทํางานอะไร
+     * @param arr
+     * @param key
+     * @return
+     * @throws
+     */
+
     // TODO ข้อ 4: เขียน JavaDoc ให้เมธอดนี้
     public static int firstIndexOf(int[] arr, int key) {
         if (arr == null) throw new IllegalArgumentException("arr must not be null");
